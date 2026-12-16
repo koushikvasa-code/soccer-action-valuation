@@ -51,26 +51,6 @@ Open the notebook, select the **Python 3.12 (soccer)** kernel, and run all cells
 
 **Known compatibility note:** `socceraction` 1.5.3 references the old `pandera.SchemaModel` name. The first cell of the notebook aliases it to `pandera.DataFrameModel` when needed.
 
-## Results (Experiment 1)
-
-Fill these in from `results/exp1_test.csv` after running the notebook.
-
-| Target | Model | ROC-AUC | Brier | Log loss |
-|---|---|---|---|---|
-| scores | Logistic Regression | | | |
-| scores | Decision Tree | | | |
-| scores | Gradient Boosting | | | |
-| concedes | Logistic Regression | | | |
-| concedes | Decision Tree | | | |
-| concedes | Gradient Boosting | | | |
-
-## Limitations
-
-- One competition and season; results may not generalize to other leagues.
-- Event data contains only on-ball actions (no off-ball movement or pressure).
-- Goals are rare, so the labels are heavily imbalanced; the project emphasizes probability metrics (AUC, Brier, log loss).
-- Action values depend on the quality of the probability models and are not a perfect measure of player quality.
-
 ## References
 
 1. T. Decroos, L. Bransen, J. Van Haaren, J. Davis. *Actions Speak Louder than Goals: Valuing Player Actions in Soccer.* KDD 2019. doi:10.1145/3292500.3330758
